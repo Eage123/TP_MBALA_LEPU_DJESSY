@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "784468920724",
+    "project_id": "tp-mobile-6f44e",
+    "storage_bucket": "tp-mobile-6f44e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784468920724:android:fd4583b3de3bda51972781",
+        "android_client_info": {
+          "package_name": "com.example.tp_mobile_programmation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNqsdVu2z8rfkYlRvif46NrUAQuG41-qM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
